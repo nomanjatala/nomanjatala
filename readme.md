@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,20&height=220&section=header&text=Muhammad%20Noman%20Tahir&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20Python%20%7C%20Web%20Development&descAlignY=58&descSize=18" alt="Muhammad Noman Tahir" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,20&height=220&section=header&text=Muhammad%20Noman%20Tahir&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20Python%20%7C%20Machine%20Learning&descAlignY=58&descSize=18" alt="Muhammad Noman Tahir" />
 </p>
 
 <p align="center">
@@ -31,6 +31,9 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white" alt="Seaborn" />
 </p>
 
 <h3 align="center">Web Development</h3>
@@ -44,6 +47,7 @@
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </p>
