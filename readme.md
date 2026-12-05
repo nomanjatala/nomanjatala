@@ -1,74 +1,56 @@
-<!-- Animated header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Muhammad%20Noman%20Tahir&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%7C%20Python%20%7C%20Web%20Development&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,20&height=220&section=header&text=Muhammad%20Noman%20Tahir&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20Python%20%7C%20Web%20Development&descAlignY=58&descSize=18" alt="Muhammad Noman Tahir" />
 </p>
 
-<!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/nomanjatala">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Noman+%F0%9F%91%8B;Python+%26+Data+Science+Enthusiast;Full-Stack+Learner+%7C+React+%26+Next.js;Fast+learner.+Always+building." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=620&height=50&lines=Hi+there%2C+I+am+Noman;Student+and+Developer;Python+%7C+NumPy+%7C+Pandas+%7C+Jupyter;React+%7C+Next.js+%7C+JavaScript;C+and+C%2B%2B" alt="Typing animation" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nomanjatala&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
   <img src="https://img.shields.io/github/followers/nomanjatala?label=Followers&style=for-the-badge&logo=github&color=8957e5" alt="followers" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
-
-- 🎓 Student with a strong focus on **Python, data analysis, and web development**
-- 🔭 Currently working on: **data science projects and full-stack apps with React / Next.js**
-- 🌱 Learning: **machine learning, data structures & algorithms, advanced JavaScript**
-- ✍️ I write on [Medium](https://medium.com/@nomanjatala) and [Dev.to](https://dev.to/nomanjatala)
-- 🎥 I share content on [YouTube](https://www.youtube.com/@noman.jatala)
-- 🤝 Open to: **collaboration, internships, and open-source contributions**
-
----
-
-## 🛠️ Tech Stack
+<h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,jupyter,c,cpp,html,css,js,react,nextjs&perline=11" alt="tech stack" />
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center"><b>Data / ML</b></td>
-    <td>Python · NumPy · Pandas · Jupyter Notebook</td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td>HTML · CSS · JavaScript · React · Next.js</td>
-  </tr>
-  <tr>
-    <td align="center"><b>Systems</b></td>
-    <td>C · C++</td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nomanjatala&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nomanjatala&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nomanjatala&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nomanjatala&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="activity graph" />
+  Hi, I am <b>Muhammad Noman Tahir</b>, a student who works with Python, data tools, and web technologies.<br>
+  I write on Medium and Dev.to, and share videos on YouTube.
 </p>
 
 ---
 
-## 🏆 Coding Profiles
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<h3 align="center">Data and Python</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+</p>
+
+<h3 align="center">Web Development</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+</p>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
+
+---
+
+<h2 align="center">🏆 Coding Profiles</h2>
 
 <p align="center">
   <a href="https://www.kaggle.com/nomanjatala"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
@@ -77,29 +59,7 @@
 
 ---
 
-## 🚀 Featured Projects
-
-> Replace the placeholders below with your real repos.
-
-<p align="center">
-  <a href="https://github.com/nomanjatala/YOUR-REPO-1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nomanjatala&repo=YOUR-REPO-1&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="project 1" />
-  </a>
-  <a href="https://github.com/nomanjatala/YOUR-REPO-2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nomanjatala&repo=YOUR-REPO-2&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="project 2" />
-  </a>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-noman-tahir-934578361/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/noman_jatala_"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://instagram.com/noman.jatala"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.reddit.com/user/noman_jatala"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
-</p>
+<h2 align="center">✍️ Writing and Videos</h2>
 
 <p align="center">
   <a href="https://medium.com/@nomanjatala"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
@@ -109,8 +69,13 @@
 
 ---
 
+<h2 align="center">🌐 Connect With Me</h2>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8957E5&center=true&vCenter=true&width=500&lines=%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it's+bad.%22" alt="quote" />
+  <a href="https://www.linkedin.com/in/muhammad-noman-tahir-934578361/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/noman_jatala_"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://instagram.com/noman.jatala"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.reddit.com/user/noman_jatala"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,20&height=120&section=footer" width="100%" alt="footer" />
